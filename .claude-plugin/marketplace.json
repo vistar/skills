@@ -1,0 +1,17 @@
+{
+  "name": "my-skills",
+  "owner": {
+    "name": "Vitaliy Star"
+  },
+  "metadata": {
+    "description": "Personal collection of Agent Skills",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "my-skills",
+      "source": "./",
+      "description": "All personal skills in one plugin"
+    }
+  ]
+}
