@@ -26,10 +26,21 @@ skills/
 
 | Skill | Description |
 |-------|-------------|
+| [aur-packaging](skills/aur-packaging/SKILL.md) | Package software for Arch Linux / AUR: write, audit and publish PKGBUILDs per the official guidelines |
 | [gitlab-ci-local](skills/gitlab-ci-local/SKILL.md) | Test and debug a GitLab CI pipeline locally instead of pushing and waiting |
 | [playwright-device-test](skills/playwright-device-test/SKILL.md) | Test any website on device profiles with Playwright device emulation |
 
 ## Install
+
+### Any agent (skills CLI)
+
+Universal installer supporting 49+ agents (OpenCode, Claude Code, Cursor, Codex, …). Installs into the current project by default; `-g` for user-wide:
+
+```sh
+npx skills add vistar/skills --skill gitlab-ci-local
+# or pick skills interactively:
+npx skills add vistar/skills
+```
 
 ### OpenCode
 

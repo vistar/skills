@@ -26,10 +26,21 @@ skills/
 
 | Скилл | Описание |
 |-------|----------|
+| [aur-packaging](skills/aur-packaging/SKILL.md) | Пакеты Arch Linux / AUR: написание, проверка и публикация PKGBUILD по официальным гайдлайнам |
 | [gitlab-ci-local](skills/gitlab-ci-local/SKILL.md) | Локальный запуск и отладка GitLab CI-пайплайна без push |
 | [playwright-device-test](skills/playwright-device-test/SKILL.md) | Тестирование сайта на профилях устройств через Playwright |
 
 ## Установка
+
+### Любой агент (skills CLI)
+
+Универсальный установщик для 49+ агентов (OpenCode, Claude Code, Cursor, Codex, …). По умолчанию ставит в текущий проект; `-g` — глобально в домашний каталог:
+
+```sh
+npx skills add vistar/skills --skill gitlab-ci-local
+# или выбрать скиллы интерактивно:
+npx skills add vistar/skills
+```
 
 ### OpenCode
 
